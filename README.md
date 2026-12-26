@@ -1,3 +1,11 @@
+# SMKVANTH
+
+Versão modificada do [Stage 37](https://github.com/williamteclado/stage37), de William Teclado (GPL-3.0). Modificado em 25/12/2026 por William Velásquez (VANTH): identidade visual e textos do site. O firmware continua sendo o Stage 37.
+
+Site: https://euwvelasquez.github.io/smkvanth/
+
+---
+
 # Stage 37
 
 *In English:* Stage 37 is a free, open-source (GPL-3.0) stage-keyboard firmware for the **M-VAVE SMK-37 Pro** (also built for the SMK-37 Elite and the MKE-P37, the same keyboard under other names; those two builds are new and still being tested on real devices): up to 16 sounds on the top pads, in two banks (acoustic piano, DX piano, electric piano, organ with Leslie, strings, pads, synth leads), a second sound layered from the bottom pads, and scale, chord, arpeggiator and note repeat, and a MIDI controller mode on the PATCH button. There is also a version for the **M-VAVE FM-1**, new and still being tested, that turns it into a sound module: 16 sounds on the white keys, played from another keyboard over MIDI IN, USB or Bluetooth MIDI. You choose the sounds and install over USB on the project page, https://williamteclado.github.io/stage37/ (in Portuguese). Unofficial, not affiliated with M-VAVE.

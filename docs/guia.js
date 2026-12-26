@@ -9,14 +9,14 @@
   const BONECO = '<svg viewBox="0 0 128 92" aria-hidden="true"><g class="gpula">'
     + '<rect x="8" y="14" width="104" height="58" rx="10" fill="#eef3f0" stroke="#b9c7c0" stroke-width="2"/>'
     + '<rect x="27" y="20" width="66" height="30" rx="7" fill="#07100b"/>'
-    + '<g class="golho" fill="#2ee670"><rect x="42" y="27" width="8" height="11" rx="4"/><rect x="70" y="27" width="8" height="11" rx="4"/></g>'
-    + '<path d="M53 40 Q60 46 67 40" fill="none" stroke="#2ee670" stroke-width="3" stroke-linecap="round"/>'
-    + '<g fill="#1c2420"><circle cx="18" cy="26" r="4"/><circle cx="18" cy="40" r="4"/><circle cx="102" cy="26" r="4"/><circle cx="102" cy="40" r="4"/></g>'
+    + '<g class="golho" fill="#d0526c"><rect x="42" y="27" width="8" height="11" rx="4"/><rect x="70" y="27" width="8" height="11" rx="4"/></g>'
+    + '<path d="M53 40 Q60 46 67 40" fill="none" stroke="#d0526c" stroke-width="3" stroke-linecap="round"/>'
+    + '<g fill="#1f2636"><circle cx="18" cy="26" r="4"/><circle cx="18" cy="40" r="4"/><circle cx="102" cy="26" r="4"/><circle cx="102" cy="40" r="4"/></g>'
     + '<rect x="14" y="54" width="92" height="14" rx="2" fill="#fff" stroke="#b9c7c0"/>'
     + '<g stroke="#b9c7c0"><path d="M27 54v14M40 54v14M53 54v14M66 54v14M79 54v14M92 54v14"/></g>'
-    + '<g fill="#1c2420"><rect x="24" y="54" width="6" height="8"/><rect x="37" y="54" width="6" height="8"/><rect x="63" y="54" width="6" height="8"/><rect x="76" y="54" width="6" height="8"/><rect x="89" y="54" width="6" height="8"/></g>'
+    + '<g fill="#1f2636"><rect x="24" y="54" width="6" height="8"/><rect x="37" y="54" width="6" height="8"/><rect x="63" y="54" width="6" height="8"/><rect x="76" y="54" width="6" height="8"/><rect x="89" y="54" width="6" height="8"/></g>'
     + '<path d="M40 72v10M80 72v10" stroke="#b9c7c0" stroke-width="5" stroke-linecap="round"/>'
-    + '<g class="gbraco"><path d="M110 46 Q118 40 114 28" fill="none" stroke="#b9c7c0" stroke-width="5" stroke-linecap="round"/><circle cx="114" cy="26" r="5" fill="#2ee670"/></g>'
+    + '<g class="gbraco"><path d="M110 46 Q118 40 114 28" fill="none" stroke="#b9c7c0" stroke-width="5" stroke-linecap="round"/><circle cx="114" cy="26" r="5" fill="#d0526c"/></g>'
     + '</g></svg>';
   const css = document.createElement('style');
   css.textContent = `
@@ -28,7 +28,7 @@
   #gluz { position:fixed; z-index:50; border-radius:14px; box-shadow:0 0 0 9999px rgba(0,0,0,.72); border:3px solid var(--verde); pointer-events:none; }
   #gluz::after { content:''; position:absolute; inset:-3px; border-radius:14px; border:3px solid var(--verde); animation:gpulsa 1.4s ease-out infinite; }
   #gluz.nada { border:0; } #gluz.nada::after { display:none; }
-  #gbalao { position:fixed; z-index:55; width:min(460px, calc(100vw - 24px)); background:#17211c; border:1.5px solid var(--verde); border-radius:16px; padding:16px 18px; box-shadow:0 14px 50px rgba(0,0,0,.7); }
+  #gbalao { position:fixed; z-index:55; width:min(460px, calc(100vw - 24px)); background:#1a2233; border:1.5px solid var(--verde); border-radius:16px; padding:16px 18px; box-shadow:0 14px 50px rgba(0,0,0,.7); }
   #gbalao .gcab { display:flex; gap:14px; align-items:flex-start; }
   #gbalao .gcab svg { width:76px; flex:none; margin-top:2px; }
   #gbalao .gtxt { flex:1; min-width:0; }
@@ -40,9 +40,9 @@
   #gbalao .gbts.lista { flex-direction:column; } #gbalao .gbts.lista button { width:100%; text-align:left; padding:11px 14px; }
   .gchama.mini { padding:8px 14px; margin:14px 0 22px; gap:12px; max-width:560px; border-color:var(--linha); } .gchama.mini svg { width:52px; } .gchama.mini b { font-size:16px; font-weight:600; }
   #gbalao .gx { position:absolute; right:10px; top:8px; background:none; border:0; color:var(--fraco); font-size:22px; line-height:1; padding:6px 8px; }
-  #gbalao .gponta { position:absolute; width:16px; height:16px; background:#17211c; border:1.5px solid var(--verde); transform:rotate(45deg); }
+  #gbalao .gponta { position:absolute; width:16px; height:16px; background:#1a2233; border:1.5px solid var(--verde); transform:rotate(45deg); }
   #gbalao .gponta.cima { top:-9px; border-right:0; border-bottom:0; } #gbalao .gponta.baixo { bottom:-9px; border-left:0; border-top:0; }
-  #gdica { display:flex; gap:12px; align-items:center; background:#17211c; border:1.5px solid var(--verde); border-radius:12px; padding:10px 14px; margin:0 0 12px; color:var(--branco); font-size:15px; }
+  #gdica { display:flex; gap:12px; align-items:center; background:#1a2233; border:1.5px solid var(--verde); border-radius:12px; padding:10px 14px; margin:0 0 12px; color:var(--branco); font-size:15px; }
   #gdica svg { width:56px; flex:none; }
   .gpula { animation:gpula 1.8s ease-in-out infinite; } .golho { animation:gpisca 4.2s infinite; transform-origin:60px 32px; } .gbraco { animation:gacena 1.1s ease-in-out infinite alternate; transform-origin:110px 46px; }
   @keyframes gpulsa { from { transform:scale(1); opacity:.9; } to { transform:scale(1.08, 1.25); opacity:0; } }

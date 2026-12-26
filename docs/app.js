@@ -1195,7 +1195,7 @@
     window.scrollTo(0, 0);
   }
   /* a aba Feedback: o formulario do Google abre com o aparelho, a versao e os timbres montados aqui ja preenchidos */
-  const FB = { url: 'https://docs.google.com/forms/d/e/1FAIpQLSc7WBETk74jKkh6aJ0td8w5XF2E2KuVbV_-szacwHsWJvVxQg/viewform', ap: 209767291, ver: 1382038635, timbres: 1727886248 };
+  const FB = { url: 'https://github.com/euwvelasquez/smkvanth', ap: 209767291, ver: 1382038635, timbres: 1727886248 };
   function fbLink() {
     const t = pads.slice(0, nPads()).map((p, i) => (p ? (i + 1) + ' ' + p.name : '')).filter(Boolean).join(', ');
     const q = new URLSearchParams({ usp: 'pp_url', ['entry.' + FB.ap]: MODELOS[$('fbap').value].nome, ['entry.' + FB.ver]: $('fbver').value, ['entry.' + FB.timbres]: t });

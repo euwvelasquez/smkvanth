@@ -1362,11 +1362,11 @@
   function poeBotao() {
     const css = document.createElement('style');
     css.textContent = '#idioma-troca{display:inline-flex;gap:2px;padding:3px;border-radius:999px;flex:none;' +
-      'background:rgba(10,14,12,.82);border:1px solid rgba(46,230,112,.35);font:600 12px/1 system-ui,sans-serif}' +
+      'background:rgba(10,14,12,.82);border:1px solid rgba(208,82,108,.35);font:600 12px/1 system-ui,sans-serif}' +
       '#idioma-troca.solto{position:fixed;top:12px;right:14px;z-index:9999}' +
-      '#idioma-troca button{all:unset;cursor:pointer;padding:6px 10px;border-radius:999px;color:#cfe9da;letter-spacing:.06em}' +
-      '#idioma-troca button.on{background:#2ee670;color:#06110a}' +
-      '#idioma-troca button:focus-visible{outline:2px solid #2ee670;outline-offset:2px}';
+      '#idioma-troca button{all:unset;cursor:pointer;padding:6px 10px;border-radius:999px;color:#eadde0;letter-spacing:.06em}' +
+      '#idioma-troca button.on{background:#d0526c;color:#ffffff}' +
+      '#idioma-troca button:focus-visible{outline:2px solid #d0526c;outline-offset:2px}';
     document.head.appendChild(css);
     botao = document.createElement('div');
     botao.id = 'idioma-troca';

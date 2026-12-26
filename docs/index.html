@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Stage 37 · firmware de palco para o SMK-37</title>
+<title>SMKVANTH · para o SMK-37</title>
 <style>
-  :root { --fundo:#060908; --carta:#121916; --linha:#26342d; --fraco:#7d9087; --texto:#c3d2ca; --branco:#f4faf6; --verde:#2ee670; --verde2:#104a2a; --alerta:#ffb547; }
+  :root { --fundo:#0b0d12; --carta:#111b2b; --linha:#292d35; --fraco:#9a968f; --texto:#e5e1d9; --branco:#f4faf6; --verde:#d0526c; --verde2:#4a1a28; --alerta:#ffb547; }
   * { box-sizing: border-box; }
   body { margin:0; background:var(--fundo); color:var(--texto); font:16px/1.45 system-ui, "Segoe UI", Roboto, sans-serif; }
   main { max-width:1080px; margin:0 auto; padding:20px 16px 80px; }
@@ -17,7 +17,7 @@
   button, select, input[type=file]::file-selector-button { font:inherit; }
   button { background:var(--carta); color:var(--branco); border:1px solid var(--linha); border-radius:9px; padding:8px 14px; cursor:pointer; }
   button:hover { border-color:var(--verde); }
-  button.forte { background:var(--verde); color:#04130a; border-color:var(--verde); font-weight:700; }
+  button.forte { background:var(--verde); color:#ffffff; border-color:var(--verde); font-weight:700; }
   button:disabled { opacity:.45; cursor:not-allowed; }
   button.mini { padding:4px 10px; font-size:13px; border-radius:7px; }
   .topo { display:flex; gap:16px; align-items:center; justify-content:space-between; flex-wrap:wrap; }
@@ -39,7 +39,7 @@
   .heroi h1 { font-size:38px; line-height:1.15; margin-bottom:14px; }
   .heroi p { font-size:18px; margin:0 0 20px; }
   a.botao { display:inline-block; text-decoration:none; background:var(--carta); color:var(--branco); border:1px solid var(--linha); border-radius:9px; padding:10px 18px; }
-  a.botao.forte { background:var(--verde); color:#04130a; border-color:var(--verde); font-weight:700; }
+  a.botao.forte { background:var(--verde); color:#ffffff; border-color:var(--verde); font-weight:700; }
   .cards { display:grid; grid-template-columns:repeat(auto-fit, minmax(250px, 1fr)); gap:12px; margin:26px 0 20px; }
   .cards > div { background:var(--carta); border-radius:14px; padding:16px; }
   .cards b { color:var(--branco); font-size:17px; }
@@ -98,7 +98,7 @@
   .item { background:var(--carta); border-radius:12px; padding:10px 12px; display:flex; flex-direction:column; gap:6px; }
   .item { cursor:pointer; border:2px solid transparent; }
   .item:hover { border-color:var(--linha, #2a3350); }
-  .item.on { border-color:var(--verde, #2ee670); }
+  .item.on { border-color:var(--verde, #d0526c); }
   .item b { color:var(--branco); font-size:16px; }
   .item span { font-size:13px; color:var(--fraco); }
   .item .bt { display:flex; gap:6px; margin-top:2px; }
@@ -144,9 +144,9 @@
   #smk .dp small + small { font-weight:500; opacity:.75; }
   #smk .dp { border-radius:6px; background:#cfd6d1; border:1px solid #b9c1bc; cursor:pointer; padding:3px 4px; font-size:9px; line-height:1.15; color:#56605a; overflow:hidden; text-align:left; font-weight:700; }
   #smk .dp small { display:block; font-weight:600; font-size:9px; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
-  #smk .dp.tem { background:#a9dcbc; border-color:#86c9a0; color:#1d4a30; }
+  #smk .dp.tem { background:#e3bcc4; border-color:#c98a97; color:#1d4a30; }
   #smk .dp.baixo.tem { background:#bfe3e6; border-color:#9dcfd4; color:#1e4a50; }
-  #smk .dp.on { background:var(--verde); border-color:#fff; color:#03170a; box-shadow:0 0 14px var(--verde); }
+  #smk .dp.on { background:var(--verde); border-color:#fff; color:#ffffff; box-shadow:0 0 14px var(--verde); }
   #smk .dp.baixo.on { background:#bffff0; box-shadow:0 0 14px #bffff0; color:#06302a; }
   #smk .faders { display:grid; grid-template-columns:repeat(4, 1fr); gap:6px; }
   #smk .fd { text-align:center; touch-action:none; cursor:ns-resize; }
@@ -154,11 +154,11 @@
   #smk .fd u i { position:absolute; left:-9px; width:24px; height:12px; margin-top:-6px; border-radius:3px; background:linear-gradient(#555, #1c1c1c); border-top:2px solid var(--verde); }
   #smk .botoes { display:grid; grid-template-columns:repeat(6, 1fr); gap:3px; margin-top:12px; background:#1a1d1b; padding:5px; border-radius:7px; }
   #smk .botoes button { padding:5px 0; font-size:7px; line-height:1; border-radius:3px; background:#2c302e; color:#cfd6d1; border:0; letter-spacing:.2px; }
-  #smk .botoes button.on { background:var(--verde); color:#03170a; }
+  #smk .botoes button.on { background:var(--verde); color:#ffffff; }
   #smk .botoes.b6 { grid-template-columns:repeat(2, 1fr); margin-top:8px; }
   #smk .botoes.b6 button { padding:6px 0; font-size:8px; }
   #smk.ctrl .dp.tem, #smk.ctrl .dp { background:#cfd6d1; border-color:#b9c1bc; color:#3b423e; box-shadow:none; }
-  #smk.ctrl .dp.lig { background:var(--verde); color:#03170a; }
+  #smk.ctrl .dp.lig { background:var(--verde); color:#ffffff; }
   #ctlpanel { display:none; background:var(--carta); border-radius:12px; padding:14px; margin-top:12px; }
   #ctlpanel.on { display:block; }
   #ctlpanel .gr { display:grid; grid-template-columns:repeat(auto-fill, minmax(270px, 1fr)); gap:6px 14px; margin:6px 0 14px; }
@@ -167,11 +167,11 @@
   #ctlpanel input, #ctlpanel select { background:var(--fundo); color:var(--branco); border:1px solid var(--linha); border-radius:6px; padding:3px 4px; font:inherit; font-size:13px; }
   #ctlpanel input { width:52px; }
   #ctlpanel .par { display:inline-flex; gap:5px; align-items:center; }
-  #ctlpanel select.cor { color:#04120a; font-weight:700; width:86px; }
+  #ctlpanel select.cor { color:#ffffff; font-weight:700; width:86px; }
   #ctl_bancos { gap:8px; margin:14px 0 10px; }
   #ctl_bancos .sub { margin-left:8px; }
   #bancos { margin:0 0 16px; } #bancos .linha { margin:0 0 8px; } #bancos p { margin:0; max-width:760px; }
-  #bancos .mini.on, #ctl_bancos .mini.on { background:var(--verde); color:#04120a; border-color:var(--verde); }
+  #bancos .mini.on, #ctl_bancos .mini.on { background:var(--verde); color:#ffffff; border-color:var(--verde); }
   #ctlpanel .ms { display:grid; grid-template-columns:1.4fr 1fr; gap:14px; margin:6px 0 18px; }
   #ctlpanel .msq { background:var(--fundo); border:1px solid var(--linha); border-radius:12px; padding:16px 18px; }
   #ctlpanel .msq h4 { margin:0 0 12px; font-size:18px; color:var(--branco); }
@@ -200,8 +200,8 @@
   button.cor { width:22px; height:22px; padding:0; border-radius:50%; border:2px solid transparent; cursor:pointer; }
   button.cor.on { border-color:#fff; box-shadow:0 0 0 2px var(--fundo), 0 0 0 4px #fff; }
   #tecl { position:relative; height:150px; user-select:none; touch-action:none; }
-  #tecl .w { position:absolute; top:0; bottom:0; background:#e9efe9; border:1px solid #060908; border-radius:0 0 6px 6px; }
-  #tecl .b { position:absolute; top:0; height:62%; background:#0b100e; border:1px solid #060908; border-radius:0 0 5px 5px; z-index:2; }
+  #tecl .w { position:absolute; top:0; bottom:0; background:#e9efe9; border:1px solid #0b0d12; border-radius:0 0 6px 6px; }
+  #tecl .b { position:absolute; top:0; height:62%; background:#0b100e; border:1px solid #0b0d12; border-radius:0 0 5px 5px; z-index:2; }
   #tecl .on { background:var(--verde) !important; }
   .ctl { display:grid; grid-template-columns:repeat(auto-fit, minmax(170px, 1fr)); gap:10px 18px; margin-top:12px; }
   .ctl label { font-size:13px; color:var(--fraco); display:flex; flex-direction:column; gap:2px; }
@@ -238,7 +238,7 @@
   #video button { display:block; position:relative; width:100%; height:100%; padding:0; border:0; border-radius:0; background:none; cursor:pointer; }
   #video img, #video iframe { display:block; width:100%; height:100%; border:0; object-fit:cover; }
   #video i { position:absolute; left:50%; top:70%; width:92px; height:92px; margin:-46px 0 0 -46px; border-radius:50%; background:var(--verde); box-shadow:0 8px 34px rgba(0,0,0,.6); transition:transform .15s; }
-  #video i::after { content:''; position:absolute; left:36px; top:27px; border-left:30px solid #06120b; border-top:19px solid transparent; border-bottom:19px solid transparent; }
+  #video i::after { content:''; position:absolute; left:36px; top:27px; border-left:30px solid #ffffff; border-top:19px solid transparent; border-bottom:19px solid transparent; }
   #video button:hover i { transform:scale(1.08); }
   @media (max-width:640px) { #video i { width:64px; height:64px; margin:-32px 0 0 -32px; } #video i::after { left:25px; top:19px; border-left-width:21px; border-top-width:13px; border-bottom-width:13px; } }
   .heroi .olho { font-size:12px; margin:40px 0 14px; }
@@ -331,7 +331,7 @@
   .qual button { border:0; background:none; color:var(--texto); padding:7px 10px; border-radius:9px; font-weight:700; font-size:14.5px; white-space:nowrap; }
   @media (min-width:1001px) { .topo { gap:8px 6px; } .som .status { max-width:142px; font-size:12.5px; line-height:1.3; margin-top:3px; } .som button { padding:8px 10px; font-size:14px; } #abas a { padding:8px 3.5px; font-size:13px; } .topo .logo { font-size:19px; } .topo .logo { line-height:1.15; } .topo .logo small { display:block; } .topo .qual button { padding-left:9px; padding-right:9px; font-size:14px; } }
   .qual button:hover { color:var(--branco); }
-  .qual button.on { background:var(--verde); color:#04130a; }
+  .qual button.on { background:var(--verde); color:#ffffff; }
   .heroi .qual.grande { display:grid; grid-template-columns:1fr 1fr; gap:14px; padding:0; border:0; background:none; max-width:620px; margin:0 0 40px; padding:0 !important; }
   .qual.grande button { background:var(--carta); border:2px solid var(--linha); border-radius:16px; padding:18px 20px; text-align:left; font-size:22px; color:var(--branco); white-space:normal; }
   .qual.grande button span { display:block; font-size:15px; font-weight:400; color:var(--texto); margin-top:4px; }
@@ -372,14 +372,15 @@
   }
   @media (orientation:landscape) and (max-height:500px) { .topo { position:static; } html { scroll-padding-top:6px; } }   /* celular deitado: a altura toda para o teclado */
   body.fm1 .sosmk, body:not(.fm1) .sofm1 { display:none; }   /* o que so vale para o SMK-37 ou para o FM-1 */
+  #abas a[hidden] { display:none; }
 </style>
 </head>
 <body>
 <main>
   <header class="topo">
-    <a class="logo" href="#inicio"><b>STAGE 37</b> <small>v1.2.2</small></a>
+    <a class="logo" href="#inicio"><b>SMKVANTH</b> <small>base Stage 37 1.2.2</small></a>
     <div class="qual" role="group" aria-label="Qual é o seu aparelho?"><button type="button" data-ap="smk">SMK-37</button><button type="button" data-ap="fm1">FM-1</button></div>
-    <nav id="abas"><a href="#inicio">Início</a><a href="#instalar">Instalar</a><a href="#timbres">Timbres</a><a class="sosmk" href="#controlador">Controlador</a><a class="sosmk" href="#midisuite">Midi Suite</a><a class="sosmk" href="#pendrive">Pendrive</a><a href="#manual">Manual</a><a href="#feedback">Feedback</a><a href="#sobre">Sobre</a></nav>
+    <nav id="abas"><a href="#inicio">Início</a><a href="#instalar">Instalar</a><a href="#timbres">Timbres</a><a class="sosmk" href="#controlador">Controlador</a><a class="sosmk" href="#midisuite">Midi Suite</a><a class="sosmk" href="#pendrive">Pendrive</a><a href="#manual">Manual</a><a href="#feedback" hidden>Feedback</a><a href="#sobre">Sobre</a></nav>
     <div class="som fica"><button class="forte" id="ligar">Conectar teclado</button><div class="status" id="status">Nenhum teclado conectado</div></div>
   </header>
 
@@ -388,9 +389,9 @@
       <p class="olho">M-VAVE SMK-37 Pro · SMK-37 Elite · MKE-P37 · FM-1</p>
       <p class="qualper">Qual é o seu?</p>
       <div class="qual grande" role="group" aria-label="Qual é o seu aparelho?"><button type="button" data-ap="smk">SMK-37<span>Pro, Elite e MKE-P37</span></button><button type="button" data-ap="fm1">FM-1<span>Módulo de som</span></button></div>
-      <h1 class="sosmk">Seu SMK-37 vira<br>um <b>teclado de palco</b>.</h1><h1 class="sofm1">Seu FM-1 vira<br>um <b>módulo de palco</b>.</h1>
+      <h1 class="sosmk">Seu SMK-37 no <b>universo VANTH</b>.</h1><h1 class="sofm1">Seu FM-1 no <b>universo VANTH</b>.</h1>
       <p class="sosmk lead">O Stage 37 é um firmware gratuito e aberto. Até 16 timbres nos pads, dois somados em layer e um modo controlador MIDI.</p><p class="sofm1 lead">O Stage 37 é um firmware gratuito e aberto. Ligue qualquer teclado MIDI na entrada do FM-1 e toque com até 16 timbres, layer, arpejador, escalas e acordes.</p>
-      <div class="linha"><a class="botao forte grande" href="#instalar">Instalar no meu teclado</a><a class="botao grande" href="#timbres">Ouvir os timbres</a></div>
+      <p class="aviso">O SMKVANTH é uma versão modificada do Stage 37, de William Teclado. O firmware que este site instala ainda é o <b>Stage 37 1.2.2</b>. O híbrido SF2 + FM está em desenvolvimento.</p><div class="linha"><a class="botao forte grande" href="#instalar">Instalar no meu teclado</a><a class="botao grande" href="#timbres">Ouvir os timbres</a></div>
       <p class="sosmk sub" style="margin-top:18px">A primeira instalação precisa do firmware original V016 da M-VAVE. A aba Instalar confere isso para você.</p><p class="sofm1 sub" style="margin-top:18px">A primeira instalação precisa do firmware original V15 ou V16 da M-VAVE. A aba Instalar confere isso para você.</p>
     </div>
     <div class="gchama"><div><b>Precisa de ajuda? Eu te mostro.</b><p class="sosmk">Instalar, atualizar, trocar os timbres, configurar o controlador: eu aponto onde clicar.</p><p class="sofm1">Instalar, trocar os timbres, resolver um problema: eu aponto onde clicar.</p></div><button class="forte">Começar</button></div>
@@ -412,9 +413,6 @@
       <div class="sosmk"><b>Ouça antes</b><p>O som desta página é o mesmo motor que roda dentro do teclado. Dá para tocar pelo computador ou com o próprio SMK-37 ligado no USB.</p></div><div class="sofm1"><b>Ouça antes</b><p>O som desta página é o mesmo motor que roda dentro do FM-1. Dá para tocar pelo computador ou com um teclado MIDI ligado no USB.</p></div>
       <div><b>Aberto e gratuito</b><p>Software livre (GPL-3.0), feito sobre o trabalho de outros projetos abertos. Os créditos estão na aba Sobre.</p></div>
     </div>
-    <p class="sosmk olho">Veja funcionando</p>
-    <div id="video" class="sosmk"></div>
-    <p class="sosmk sub">Um passeio pelo painel inteiro, controle por controle, em 9 minutos.</p>
     <p class="aviso">Firmware não oficial, sem ligação com a M-VAVE. As versões do SMK-37 Elite, do MKE-P37 e do FM-1 são novas e ainda estão em teste. Esta é a versão 1.2.2: em layer, as combinações mais pesadas (como órgão com piano) ainda podem dar pequenos estalos.</p>
   </section>
 
@@ -988,14 +986,14 @@
       <div class="linha" style="margin-top:18px"><a id="fbabre" class="botao forte grande" target="_blank" rel="noopener">Abrir o formulário</a></div>
       <p class="sub" style="margin-top:14px">Tem foto ou vídeo? Suba no YouTube como não listado, ou no Google Drive com o link aberto, e cole o link no formulário.</p>
     </div>
-    <p class="sub">O e-mail só serve para eu responder. Você pode enviar sem nome e sem e-mail. Se preferir, abra um relato no <a href="https://github.com/williamteclado/stage37/issues" target="_blank" rel="noopener">GitHub do projeto</a>.</p>
+    <p class="sub">O e-mail só serve para eu responder. Você pode enviar sem nome e sem e-mail. Se preferir, abra um relato no <a href="https://github.com/euwvelasquez/smkvanth" target="_blank" rel="noopener">GitHub do projeto</a>.</p>
   </section>
 
   <section data-aba="sobre" class="coluna">
     <p class="olho">Sobre</p>
-    <h1 class="titulo">Sobre o Stage 37</h1>
-    <p class="lead">Criado por <b>William Teclado</b> (@williamteclado), músico e criador de conteúdo sobre teclados, para ter no SMK-37 os timbres que um tecladista usa no palco.</p>
-    <p class="sub">Achou um problema ou tem uma ideia? Conte na aba <a href="#feedback">Feedback</a>.</p>
+    <h1 class="titulo">Sobre o SMKVANTH</h1>
+    <p class="lead">Mantido por <b>William Velásquez</b> (VANTH).</p>
+    <p class="sub">Versão modificada do <a href="https://github.com/williamteclado/stage37" target="_blank" rel="noopener">Stage 37</a>, criado por William Teclado (@williamteclado). Modificado em 25/12/2026: nome, cores, textos de abertura, vídeo e feedback. O firmware continua sendo o Stage 37. O histórico de versões abaixo é o do projeto original.</p>
     <div class="sofm1">
     <h2>Versão 1.2.2</h2>
     <p class="sub">Esta correção é dos teclados SMK-37 e MKE-P37. No FM-1 nada muda: quem já está na 1.2.1 não precisa atualizar.</p>
@@ -1081,11 +1079,11 @@
       <tr><td>Reverb</td><td>Reverb do Clouds, de Émilie Gillet (Mutable Instruments), na versão Oliverb do Parasites, de Matthias Puech.</td></tr>
       <tr><td>Motor, layer, efeitos, telas, modo controlador e este site</td><td>William Teclado.</td></tr>
     </table></div>
-    <p class="sub">O Stage 37 é software livre sob a licença GPL-3.0: pode usar, estudar, mudar e repassar, desde que o código-fonte acompanhe, sob a mesma licença. <a href="CREDITOS.md">Créditos completos</a> · <a href="LICENSE.txt">Licença</a> · <a href="https://github.com/williamteclado/stage37" target="_blank" rel="noopener">Código-fonte no GitHub</a></p>
+    <p class="sub">O Stage 37 é software livre sob a licença GPL-3.0: pode usar, estudar, mudar e repassar, desde que o código-fonte acompanhe, sob a mesma licença. <a href="CREDITOS.md">Créditos completos</a> · <a href="LICENSE.txt">Licença</a> · <a href="https://github.com/euwvelasquez/smkvanth" target="_blank" rel="noopener">Código-fonte no GitHub</a></p>
     <p class="sub">M-VAVE e SMK-37 são marcas dos seus donos. Este projeto não tem ligação com a M-VAVE.</p>
   </section>
 
-<p class="rodape">Stage 37 é um firmware não oficial, sem ligação com a M-VAVE, e é software livre (GPL-3.0). O órgão vem do OrganVave e o sintetizador do FMini-1, de Guilherme Ruppert; o piano elétrico vem do Frodhes, de Leonardo Mirabal. <a href="#sobre">Créditos</a> · <a href="LICENSE.txt">Licença</a></p>
+<p class="rodape">SMKVANTH é uma versão modificada do Stage 37, de William Teclado, e é software livre (GPL-3.0). Não é oficial nem tem ligação com a M-VAVE. <a href="#sobre">Créditos</a> · <a href="LICENSE.txt">Licença</a> · <a href="https://github.com/euwvelasquez/smkvanth">Código-fonte</a></p>
 </main>
 <div id="envio"><div><b>Enviando para o teclado</b><button id="enviofecha" class="mini">Fechar</button></div><progress id="enviobar" max="100" value="0"></progress><div id="enviotxt" aria-live="polite"></div></div>
 <div id="cfm" class="ovl" hidden>
@@ -1110,11 +1108,10 @@
 <script src="oficial.js?v=1322"></script>
 <script src="motor.js?v=1322"></script>
 <script src="painel_fm1.js?v=5"></script>
-<script src="app.js?v=51ee8f"></script>
-<script src="guia.js?v=f3e3bc"></script>
+<script src="app.js?v=smkv1"></script>
+<script src="guia.js?v=smkv1"></script>
 <script src="midisuite.js?v=3"></script>
 <script src="pendrive.js?v=2"></script>
-<script src="video.js?v=1"></script>
-<script src="idioma.js?v=3905fc"></script>
+<script src="idioma.js?v=smkv1"></script>
 </body>
 </html>
